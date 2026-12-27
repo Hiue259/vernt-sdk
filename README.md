@@ -1,3 +1,5 @@
+<p align="center"><a href="https://vernt.app/"><img src="https://github.com/user-attachments/assets/c7a5f28f-8450-4229-99a0-88124ebddf4e" alt="VERNT — Trust Through Proof" width="100%"></a></p>
+
 # VERNT SDK
 
 **Trust through proof.** An open, independently maintained JavaScript/TypeScript starter for developers integrating with the public VERNT ecosystem.
@@ -42,6 +44,17 @@ For real API integration, use only routes, permissions and authentication docume
 ## Contributing
 
 Open an issue or pull request with a minimal reproduction, synthetic fixtures and relevant tests. No production secrets, private logs, personal data or proprietary code. See [SECURITY.md](SECURITY.md).
+
+## Build with VERNT
+
+- [Developer quick start](https://github.com/Vernt-app/vernt-docs/blob/main/guides/developer-quickstart.md) — run the offline preview.
+- [Official developer interface](https://vernt.app/developers) — authoritative source for available public API contracts, permissions and quotas.
+- [Changelog](CHANGELOG.md) · [Release checklist](RELEASE.md) · [Public roadmap](https://github.com/Vernt-app/vernt-docs/blob/main/ROADMAP.md).
+
+## Join the community
+
+Have an integration idea? [Start a discussion](https://github.com/Vernt-app/vernt-sdk/discussions). [Good first issues](https://github.com/Vernt-app/vernt-sdk/labels/good%20first%20issue) are a great way to contribute. Star this repository if it is useful to you, or help improve the documentation and examples.
+
 
 ## License
 
